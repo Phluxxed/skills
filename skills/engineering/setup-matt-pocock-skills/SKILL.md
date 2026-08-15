@@ -1,6 +1,6 @@
 ---
 name: setup-matt-pocock-skills
-description: Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.
+description: Configure the current repo for the engineering skills by setting up its issue tracker, triage label vocabulary, and domain doc layout. Use when the user asks to set up Matt Pocock's skills, or when code-review, triage, to-spec, to-tickets, or wayfinder needs repo configuration that is missing from docs/agents/.
 ---
 
 # Setup Matt Pocock's Skills
