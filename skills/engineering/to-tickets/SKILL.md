@@ -1,14 +1,15 @@
 ---
 name: to-tickets
 description: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker — edges as text in one file per ticket locally, or native blocking links on a real tracker.
-disable-model-invocation: true
 ---
 
 # To Tickets
 
 Break a plan, spec, or conversation into a set of **tickets** — tracer-bullet vertical slices, each declaring the tickets that **block** it.
 
-The issue tracker and triage label vocabulary should have been provided to you — run `/setup-matt-pocock-skills` if not.
+## Repository setup preflight
+
+Before any tracker read or write, check for both `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md`. If either is missing, invoke `setup-matt-pocock-skills`, let its confirm-and-write flow finish, then resume. If the user declines setup, stop without choosing a tracker or label mapping.
 
 ## Process
 

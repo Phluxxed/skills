@@ -10,8 +10,6 @@ Two-axis review of the diff between `HEAD` and a fixed point the user supplies:
 
 Both axes run as **parallel sub-agents** so they don't pollute each other's context, then this skill aggregates their findings.
 
-The issue tracker should have been provided to you — run `/setup-matt-pocock-skills` if `docs/agents/issue-tracker.md` is missing.
-
 ## Process
 
 ### 1. Pin the fixed point
@@ -23,6 +21,8 @@ Capture the diff command once: `git diff <fixed-point>...HEAD` (three-dot, so th
 Before going further, confirm the fixed point resolves (`git rev-parse <fixed-point>`) and the diff is non-empty. A bad ref or empty diff should fail here — not inside two parallel sub-agents.
 
 ### 2. Identify the spec source
+
+Before fetching an issue-backed spec, check for `docs/agents/issue-tracker.md`. If it is missing, invoke `setup-matt-pocock-skills`, let its confirm-and-write flow finish, then resume. If the user declines setup, skip issue-tracker lookup and ask for another spec source.
 
 Look for the originating spec, in this order:
 
